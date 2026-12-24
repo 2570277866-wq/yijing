@@ -1,0 +1,77 @@
+.page {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 40rpx 32rpx 80rpx;
+  background: #f2f0eb;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 32rpx;
+  padding: 0 8rpx;
+}
+
+.h1 {
+  color: #1f2937;
+  font-size: 44rpx;
+  font-weight: 700;
+}
+
+.h2 {
+  margin-top: 12rpx;
+  color: #9ca3af;
+  font-size: 25rpx;
+}
+
+.card {
+  box-sizing: border-box;
+  padding: 16rpx 32rpx;
+  border-radius: 24rpx;
+  background: #ffffff;
+  box-shadow: 0 6rpx 28rpx rgba(0, 0, 0, 0.05);
+}
+
+.item {
+  padding: 26rpx 0;
+  border-bottom: 2rpx solid #f3f4f6;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.k {
+  display: block;
+  margin-bottom: 12rpx;
+  color: #8a6b18;
+  font-size: 27rpx;
+  font-weight: 700;
+}
+
+.v {
+  display: block;
+  color: #4b5563;
+  font-size: 27rpx;
+  line-height: 1.85;
+}
+
+.btn {
+  margin-top: 36rpx;
+  border-radius: 16rpx;
+  background: linear-gradient(135deg, #b8860b, #96690a);
+  color: #ffffff;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.btn::after {
+  border: none;
+}
+
+.tip {
+  margin-top: 24rpx;
+  color: #9ca3af;
+  font-size: 23rpx;
+  text-align: center;
+}

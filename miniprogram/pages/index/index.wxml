@@ -1,0 +1,20 @@
+<view class="page">
+  <view class="hero">
+    <text class="title">生辰文化参考</text>
+    <text class="subtitle">传统历法 · 文化参考</text>
+  </view>
+
+  <view class="card">
+    <text class="desc">依据传统历法整理个人基础信息，提供性格特质与发展方向的参考。</text>
+    <view class="features">
+      <view class="fitem"><text class="fdot">·</text><text>传统历法基础整理</text></view>
+      <view class="fitem"><text class="fdot">·</text><text>个人性格特质参考</text></view>
+      <view class="fitem"><text class="fdot">·</text><text>发展方向参考建议</text></view>
+    </view>
+    <button class="btn" bindtap="goForm">开始了解</button>
+    <button class="btn ghost" bindtap="goQuery">已下单？查看结果</button>
+    <view class="linkrow"><text class="link" bindtap="goAbout">使用说明 · 隐私声明</text></view>
+  </view>
+
+  <view class="tip">本服务仅供传统文化参考与个人自省之用，不构成任何决策依据</view>
+</view>

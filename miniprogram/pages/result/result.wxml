@@ -1,0 +1,55 @@
+<view class="page">
+  <!-- 未加载：输入查询码 -->
+  <block wx:if="{{!loaded}}">
+    <view class="head">
+      <text class="h1">查看参考报告</text>
+      <text class="h2">输入下单时获得的查询码</text>
+    </view>
+    <view class="card">
+      <input class="code-input" placeholder="请输入 6 位查询码" maxlength="8"
+             value="{{inputCode}}" bindinput="onInput" type="number" />
+      <button class="btn" bindtap="doQuery" loading="{{loading}}" disabled="{{loading}}">查询</button>
+    </view>
+  </block>
+
+  <!-- 已加载 -->
+  <block wx:else>
+    <view class="topbar">
+      <text class="topcode" bindtap="copyCode">查询码 {{code}}</text>
+      <text class="topstatus">{{status}}</text>
+    </view>
+
+    <!-- 未支付 -->
+    <block wx:if="{{!paid}}">
+      <view class="state-card">
+        <text class="ico">💳</text>
+        <text class="stitle">订单待支付</text>
+        <text class="sdesc">完成支付后即可开始整理</text>
+      </view>
+    </block>
+
+    <!-- 已支付但未出报告：显示进度 -->
+    <block wx:elif="{{sections.length === 0}}">
+      <view class="state-card">
+        <text class="ico">📜</text>
+        <text class="stitle">正在整理中</text>
+        <text class="sdesc">报告将由分析师人工整理后出具</text>
+        <view class="steps">
+          <view class="step" wx:for="{{progress}}" wx:key="*this">
+            <text class="dot">·</text>
+            <text>{{item}}</text>
+          </view>
+        </view>
+      </view>
+    </block>
+
+    <!-- 已出报告 -->
+    <block wx:else>
+      <view class="sec" wx:for="{{sections}}" wx:key="title">
+        <view class="sec-title">{{item.title}}</view>
+        <text class="sec-text">{{item.text}}</text>
+      </view>
+      <view class="foot">本报告仅供传统文化参考与个人自省之用<br />不构成任何决策依据</view>
+    </block>
+  </block>
+</view>

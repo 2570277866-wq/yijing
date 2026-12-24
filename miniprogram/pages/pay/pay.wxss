@@ -1,0 +1,115 @@
+.page {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 48rpx 32rpx 80rpx;
+  background: #f2f0eb;
+}
+
+.head {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 36rpx;
+  padding: 0 8rpx;
+}
+
+.h1 {
+  color: #1f2937;
+  font-size: 44rpx;
+  font-weight: 700;
+}
+
+.h2 {
+  margin-top: 12rpx;
+  color: #9ca3af;
+  font-size: 25rpx;
+}
+
+.card {
+  box-sizing: border-box;
+  padding: 40rpx 36rpx;
+  border-radius: 24rpx;
+  background: #ffffff;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.07);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0;
+}
+
+.k {
+  color: #6b7280;
+  font-size: 27rpx;
+}
+
+.v {
+  color: #1f2937;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.v.code {
+  color: #b8860b;
+  letter-spacing: 4rpx;
+  font-size: 32rpx;
+}
+
+.line {
+  margin: 24rpx 0 8rpx;
+  border-top: 2rpx dashed #e5e7eb;
+}
+
+.amount {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  padding: 28rpx 0 12rpx;
+}
+
+.cur {
+  color: #b8860b;
+  font-size: 34rpx;
+  font-weight: 600;
+  margin-right: 4rpx;
+}
+
+.num {
+  color: #b8860b;
+  font-size: 84rpx;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.btn {
+  margin-top: 32rpx;
+  border-radius: 16rpx;
+  background: linear-gradient(135deg, #b8860b, #96690a);
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: 600;
+  letter-spacing: 2rpx;
+}
+
+.btn::after {
+  border: none;
+}
+
+.btn[disabled] {
+  opacity: 0.6;
+}
+
+.keep {
+  margin-top: 36rpx;
+  color: #9ca3af;
+  font-size: 24rpx;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.hl {
+  color: #b8860b;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+}

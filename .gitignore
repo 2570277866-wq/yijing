@@ -1,0 +1,20 @@
+# ---- 大文件 / 生成物（不推）----
+00_raw/
+03_index/bm25.pkl
+03_index/bm25_*.pkl
+03_index/chunks.jsonl
+03_index/chunks.raw_backup.jsonl
+*.pyc
+__pycache__/
+*.pkl
+
+# ---- 隐私 / 客户数据 ----
+data/
+*.log
+.code
+.oid
+.oid2
+
+# ---- WorkBuddy 工作区产物 ----
+.workbuddy/
+*.genie

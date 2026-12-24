@@ -1,0 +1,106 @@
+.page {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: 72rpx 40rpx 80rpx;
+  background: linear-gradient(180deg, #1f2937 0%, #111827 46%, #f2f0eb 46%, #f2f0eb 100%);
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 56rpx;
+}
+
+.title {
+  color: #f9fafb;
+  font-size: 56rpx;
+  font-weight: 700;
+  letter-spacing: 6rpx;
+}
+
+.subtitle {
+  margin-top: 16rpx;
+  color: #9ca3af;
+  font-size: 26rpx;
+  letter-spacing: 3rpx;
+}
+
+.card {
+  box-sizing: border-box;
+  padding: 48rpx 40rpx;
+  border-radius: 28rpx;
+  background: #ffffff;
+  box-shadow: 0 12rpx 48rpx rgba(0, 0, 0, 0.12);
+}
+
+.desc {
+  color: #374151;
+  font-size: 29rpx;
+  line-height: 1.9;
+}
+
+.features {
+  margin: 36rpx 0 44rpx;
+}
+
+.fitem {
+  display: flex;
+  align-items: center;
+  padding: 18rpx 0;
+  border-top: 2rpx solid #f3f4f6;
+  color: #4b5563;
+  font-size: 28rpx;
+}
+
+.fitem:first-child {
+  border-top: none;
+}
+
+.fdot {
+  margin-right: 16rpx;
+  color: #b8860b;
+  font-weight: 700;
+}
+
+.btn {
+  margin-top: 20rpx;
+  border-radius: 16rpx;
+  background: linear-gradient(135deg, #b8860b, #96690a);
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: 600;
+  letter-spacing: 2rpx;
+}
+
+.btn::after {
+  border: none;
+}
+
+.btn.ghost {
+  margin-top: 16rpx;
+  background: transparent;
+  color: #8a6b18;
+  border: 2rpx solid #e5d9b8;
+  font-size: 27rpx;
+  font-weight: 400;
+}
+
+.tip {
+  margin-top: 44rpx;
+  color: #9ca3af;
+  font-size: 22rpx;
+  line-height: 1.8;
+  text-align: center;
+  padding: 0 20rpx;
+}
+
+.linkrow {
+  margin-top: 28rpx;
+  text-align: center;
+}
+
+.link {
+  color: #8a6b18;
+  font-size: 25rpx;
+  text-decoration: underline;
+}

@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="head">
+    <text class="h1">使用说明</text>
+    <text class="h2">服务内容 · 隐私 · 联系方式</text>
+  </view>
+
+  <view class="card">
+    <view class="item" wx:for="{{info.items}}" wx:key="k">
+      <text class="k">{{item.k}}</text>
+      <text class="v">{{item.v}}</text>
+    </view>
+  </view>
+
+  <button class="btn" bindtap="copyEmail">复制联系邮箱</button>
+  <view class="tip">如对本服务有任何疑问，欢迎通过邮箱联系我们</view>
+</view>
